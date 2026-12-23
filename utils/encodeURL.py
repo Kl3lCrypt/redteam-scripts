@@ -6,9 +6,9 @@ from base64 import b64encode
 
 def getArguments():
     parser = argparse.ArgumentParser(description="De texto plano a BASE64_URLENCODE")
-    parser.add_argument("--url-encode-b64", "-b",dest="url_encode_b64", type=str, help='Payload. Ex: <?php system("whoami"); ?>')
-    parser.add_argument("--url-encode", "-u", dest="url_encode", type=str, help="Texto a urlencodear")
-    parser.add_argument("--url-encode_full", "-uf", dest="url_encode_full", type=str, help="Encodea URL todos los caracteres")
+    parser.add_argument("--url-encode-b64", "-b",dest="url_encode_b64", type=str, help='TEXT TO B64_URL')
+    parser.add_argument("--url-encode", "-u", dest="url_encode", type=str, help="TEXT TO URL")
+    parser.add_argument("--url-encode_full", "-uf", dest="url_encode_full", type=str, help="TEXT TO URL_FULL")
     args = parser.parse_args()
     return args
 
